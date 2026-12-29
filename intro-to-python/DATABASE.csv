@@ -1,0 +1,31 @@
+Time_Stamp,Year,Month,Response_ID,Hunger_Experience,Moving_Times,Self_Confidence,Hometown,Age,Parental_Income,Race_Ethnicity,School_Year,Transfer_Student,College,Gender_Identity,Sex,Living_Location
+4/1/2030 11:35,2030,April,1,Yes,0,Agree slightly,Demo Springs,18,"$60,000 - $99,999",Pacific Islander,1st year undergraduate,Yes,College A,Man,Male,On campus
+4/2/2030 15:36,2030,April,2,No,1,Agree slightly,Demo Springs,21,"Below $40,000",Pacific Islander,1st year undergraduate,No,College C,Woman,Female,On campus
+4/2/2030 9:24,2030,April,3,No,4,Agree somewhat,Practice Falls,21,"$40,000 - $59,999",Pacific Islander,1st year undergraduate,Yes,College B,Non-binary,Male,On campus
+4/3/2030 18:46,2030,April,4,Yes,1,Agree strongly,Example City,22,"Below $40,000",Pacific Islander,1st year undergraduate,Yes,College A,Woman,Female,Off campus
+4/3/2030 14:39,2030,April,5,Yes,3,Agree strongly,Practice Falls,19,"$40,000 - $59,999",Black,1st year undergraduate,Yes,College B,Non-binary,Male,Off campus
+4/4/2030 20:38,2030,April,6,No,4,Agree slightly,Example City,22,"$100,000 - $174,999",Black,3rd year undergraduate,No,College B,Man,Male,Off campus
+4/4/2030 19:14,2030,April,7,Yes,4,Agree strongly,Practice Falls,23,"$60,000 - $99,999",Pacific Islander,4th year undergraduate,Yes,College B,Woman,Female,On campus
+4/5/2030 13:40,2030,April,8,Yes,5,Agree slightly,Example City,23,"$60,000 - $99,999",Pacific Islander,4th year undergraduate,No,College C,Woman,Female,Off campus
+4/5/2030 9:39,2030,April,9,No,1,Agree slightly,Testville,18,"$40,000 - $59,999",Asian,2nd year undergraduate,Yes,College A,Man,Male,Off campus
+4/6/2030 16:15,2030,April,10,No,3,Disagree slightly,Demo Springs,20,"$40,000 - $59,999",Latino/a/e,3rd year undergraduate,Yes,College B,Man,Male,Off campus
+4/6/2030 12:19,2030,April,11,No,1,Agree somewhat,Sampletown,23,"$40,000 - $59,999",White (of European descent),4th year undergraduate,Yes,College A,Man,Male,Off campus
+4/7/2030 9:19,2030,April,12,No,4,Agree strongly,Demo Springs,22,"$60,000 - $99,999",Black,1st year undergraduate,No,College C,Man,Male,Off campus
+4/7/2030 15:35,2030,April,13,No,3,Disagree slightly,Example City,19,"Below $40,000",Black,4th year undergraduate,No,College A,Man,Male,Off campus
+4/8/2030 10:10,2030,April,14,Yes,1,Agree slightly,Practice Falls,22,"Below $40,000",White (of European descent),2nd year undergraduate,Yes,College B,Non-binary,Female,On campus
+4/8/2030 14:48,2030,April,15,No,3,Agree slightly,Example City,21,"$100,000 - $174,999",Latino/a/e,4th year undergraduate,No,College A,Man,Male,On campus
+4/9/2030 20:31,2030,April,16,Yes,2,Disagree slightly,Sampletown,22,"Below $40,000",Black,3rd year undergraduate,No,College C,Woman,Female,On campus
+4/9/2030 19:15,2030,April,17,Yes,2,Agree strongly,Sampletown,20,"$40,000 - $59,999",Pacific Islander,3rd year undergraduate,Yes,College A,Non-binary,Male,On campus
+4/10/2030 15:57,2030,April,18,No,1,Disagree slightly,Practice Falls,23,"Below $40,000",White (of European descent),3rd year undergraduate,No,College B,Woman,Female,On campus
+4/10/2030 16:56,2030,April,19,No,2,Agree slightly,Sampletown,18,"$40,000 - $59,999",Latino/a/e,2nd year undergraduate,No,College A,Non-binary,Male,Off campus
+4/11/2030 16:51,2030,April,20,No,5,Agree slightly,Example City,21,"$40,000 - $59,999",Latino/a/e,2nd year undergraduate,No,College C,Non-binary,Female,Off campus
+4/11/2030 20:35,2030,April,21,No,3,Agree slightly,Sampletown,19,"$40,000 - $59,999",White (of European descent),2nd year undergraduate,Yes,College B,Woman,Female,On campus
+4/12/2030 19:32,2030,April,22,No,4,Agree somewhat,Example City,18,"Below $40,000",Pacific Islander,2nd year undergraduate,No,College A,Non-binary,Male,On campus
+4/12/2030 13:23,2030,April,23,No,4,Agree somewhat,Demo Springs,20,"$60,000 - $99,999",Pacific Islander,4th year undergraduate,No,College A,Woman,Female,Off campus
+4/13/2030 19:47,2030,April,24,Yes,3,Agree somewhat,Demo Springs,19,"Below $40,000",Latino/a/e,2nd year undergraduate,Yes,College A,Man,Male,On campus
+4/13/2030 11:40,2030,April,25,Yes,5,Agree slightly,Demo Springs,18,"$60,000 - $99,999",Pacific Islander,4th year undergraduate,No,College C,Woman,Female,On campus
+4/14/2030 12:27,2030,April,26,No,0,Disagree slightly,Demo Springs,18,"Below $40,000",Latino/a/e,3rd year undergraduate,Yes,College C,Woman,Female,On campus
+4/14/2030 16:42,2030,April,27,Yes,3,Agree somewhat,Demo Springs,20,"$40,000 - $59,999",Latino/a/e,2nd year undergraduate,No,College A,Man,Male,Off campus
+4/15/2030 14:14,2030,April,28,Yes,1,Disagree slightly,Example City,19,"$60,000 - $99,999",White (of European descent),2nd year undergraduate,Yes,College C,Man,Male,Off campus
+4/15/2030 13:18,2030,April,29,No,1,Agree slightly,Testville,21,"$40,000 - $59,999",Black,2nd year undergraduate,Yes,College B,Woman,Female,Off campus
+4/16/2030 15:22,2030,April,30,No,2,Agree slightly,Practice Falls,18,"$60,000 - $99,999",Pacific Islander,4th year undergraduate,No,College C,Man,Male,On campus
