@@ -1,7 +1,8 @@
 # Data Visualization in R: tables and figures
-# Workshop of the Cornell Center for Social Sciences (CCSS), Cornell University, Fall 2024
+# Workshop, Cornell University, Fall 2024
+# Designed and taught by Samantha De León Sautu, Data Science Fellow,
+# in collaboration with the Cornell Center for Social Sciences (CCSS)
 # https://socialsciences.cornell.edu/
-# Designed and taught by Samantha De León Sautu, CCSS Data Science Fellow
 # Data: mtcars, the practice dataset included in R
 
 #where are we?
